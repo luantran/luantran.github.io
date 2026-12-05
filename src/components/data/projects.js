@@ -1,15 +1,15 @@
-import councilPng from "../../assets/images/councilofclassifiers.png";
-import councilGif from "../../assets/gifs/councilofclassifiers.gif";
-import medicalImagingGif from "../../assets/gifs/multimodal_ui.gif";
-import medicalImagingPng from "../../assets/images/multimodal.png";
-import methodologyPng from "../../assets/images/methodology.png";
-import dashboardGif from "../../assets/gifs/dashboard.gif";
-import dashboardPng from "../../assets/images/dashboard.png";
-import notilyticsGif from "../../assets/gifs/notilytics.gif";
-import notilyticsPng from "../../assets/images/notilytics.png";
-import portfolioGif from "../../assets/gifs/portfolio.gif";
-import portfolioPng from "../../assets/images/portfolio.png";
-import cspPng from "../../assets/images/concordiasafepath.png";
+import councilPng from "../../assets/images/councilofclassifiers.webp";
+import councilGif from "../../assets/gifs/councilofclassifiers.webp";
+import medicalImagingGif from "../../assets/gifs/multimodal_ui.webp";
+import medicalImagingPng from "../../assets/images/multimodal.webp";
+import methodologyPng from "../../assets/images/methodology.webp";
+import dashboardGif from "../../assets/gifs/dashboard.webp";
+import dashboardPng from "../../assets/images/dashboard.webp";
+import notilyticsGif from "../../assets/gifs/notilytics.webp";
+import notilyticsPng from "../../assets/images/notilytics.webp";
+import portfolioGif from "../../assets/gifs/portfolio.webp";
+import portfolioPng from "../../assets/images/portfolio.webp";
+import cspPng from "../../assets/images/concordiasafepath.webp";
 
 export const projectData = [
   {
